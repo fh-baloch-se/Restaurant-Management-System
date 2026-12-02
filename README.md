@@ -22,7 +22,7 @@ A beginner-friendly, terminal-based restaurant ordering system built with Python
 ## Screenshots
 
 ### Signup and Login
-![Signup and Login](screenshots/01-login_1.png)
+![Signup and Login](screenshots/01-login.png)
 
 ### Menu and Ordering
 ![Menu and Ordering](screenshots/02-manu-ordering-sys.png)
