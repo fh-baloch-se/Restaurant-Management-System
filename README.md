@@ -31,7 +31,7 @@ A beginner-friendly, terminal-based restaurant ordering system built with Python
 ![Bill without Discount](screenshots/02-bill-without-discount.png)
 
 ### Bill with 20% Discount
-![Bill with Discount](screenshots/04-bill-with-discount_1.png)
+![Bill with Discount](screenshots/04-bill-with-discount.png)
 
 ## Limitations and Future Improvements
 - Account data is not saved after the program closes
